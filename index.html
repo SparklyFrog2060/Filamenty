@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moje Filamenty</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #111111;
+      background-color: #ffffff;
+      background-image: 
+        linear-gradient(to right, #00000020 1px, transparent 1px),
+        linear-gradient(to bottom, #00000020 1px, transparent 1px);
+      background-size: 25px 25px;
+      /* Margines od krawędzi ekranu */
+      padding: 0 20px 80px 20px; 
+      box-sizing: border-box;
+    }
+
+    .title {
+      font-size: 3rem;
+      font-weight: 800;
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .grid {
+      display: grid;
+      /* Dokładnie 3 kolumny (na urządzeniach mobilnych dopasują się do 1) */
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 30px; /* Większy odstęp pionowy na opisy */
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Karta pojedynczego filamentu */
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Żeby obrazki były równe i bez przycinania */
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: contain; /* Obrazek zachowuje całe proporcje i nie jest ścinany */
+      margin-bottom: 12px;
+    }
+
+    .filament-type {
+      font-weight: 800;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .filament-color {
+      font-weight: 400;
+      font-size: 0.95rem;
+      color: #666666;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="title">Filamenty</h1>
+
+  <div class="grid">
+    
+    <!-- KARTA 1 -->
+    <div class="card">
+      <img src="img/1.png" alt="Filament">
+      <div class="filament-type">PLA Silk</div>
+      <div class="filament-color">Złoty</div>
+    </div>
+
+    <!-- KARTA 2 -->
+    <div class="card">
+      <img src="img/2.png" alt="Filament">
+      <div class="filament-type">PLA Mat</div>
+      <div class="filament-color">Zielony Oliwka</div>
+    </div>
+
+    <!-- KARTA 3 -->
+    <div class="card">
+      <img src="img/3.png" alt="Filament">
+      <div class="filament-type">PETG HS</div>
+      <div class="filament-color">Różowy</div>
+    </div>
+
+    <!-- KARTA 4 -->
+    <div class="card">
+      <img src="img/4.png" alt="Filament">
+      <div class="filament-type">PETG HS</div>
+      <div class="filament-color">Zielony</div>
+    </div>
+
+    <!-- KARTA 5 -->
+    <div class="card">
+      <img src="img/5.png" alt="Filament">
+      <div class="filament-type">PLA GALAXY</div>
+      <div class="filament-color">Galaktyczny</div>
+    </div>
+
+    <!-- KARTA 6 -->
+    <div class="card">
+      <img src="img/6.png" alt="Filament">
+      <div class="filament-type">PLA SILK</div>
+      <div class="filament-color">Czerwono-Żółty</div>
+    </div>
+
+    <!-- KARTA 7 -->
+    <div class="card">
+      <img src="img/7.png" alt="Filament">
+      <div class="filament-type">PETG</div>
+      <div class="filament-color">Bezowy</div>
+    </div>
+
+    <!-- KARTA 8 -->
+    <div class="card">
+      <img src="img/8.png" alt="Filament">
+      <div class="filament-type">TPU</div>
+      <div class="filament-color">Czarny</div>
+    </div>
+
+    <!-- KARTA 9 -->
+    <div class="card">
+      <img src="img/9.png" alt="Filament">
+      <div class="filament-type">PLA</div>
+      <div class="filament-color">Szaro-Niebieski</div>
+    </div>
+
+    <!-- KARTA 10 -->
+    <div class="card">
+      <img src="img/10.png" alt="Filament">
+      <div class="filament-type">PETG</div>
+      <div class="filament-color">Szary</div>
+    </div>
+
+    <!-- KARTA 11 -->
+    <div class="card">
+      <img src="img/11.png" alt="Filament">
+      <div class="filament-type">PLA SILK</div>
+      <div class="filament-color">Czarno-Zielony</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
